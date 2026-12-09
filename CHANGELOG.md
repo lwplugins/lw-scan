@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.4.8] - 2026-12-09
+
+### Changed
+- Tested up to WordPress 7.2.
+- Development dependencies updated for open security advisories (build tooling only; the plugin code and the admin build are unchanged).
+
 ## [1.4.7] - 2026-10-03
 
 ### Fixed
